@@ -10,5 +10,5 @@ function clearDisplay() {
 
 function showValue() {
   // Ubah output menjadi "UTANG DI BAYAR BANG" tanpa menghitung ekspresi
-  display.value = "UTANG DIBAYAR BANG";
+  display.value = "LOVE YOU❤️";
 }

@@ -17,6 +17,7 @@ body {
   }
   
   #display {
+    color: black;
     width: 92%;
     height: 30px;
     font-size: 24px;
